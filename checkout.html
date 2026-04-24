@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Peter Mensah">
+  <meta name="description" content="Complete your vehicle booking with secure payment processing.">
+  <title>Checkout | Drive Easy</title>
+  <link rel="icon" type="image/png" href="images/logo/justcarlogo.png">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/logo/logowithoutbg.png" alt="Drive Easy logo">
+        </a>
+      </div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="vehicle.html">Vehicles</a></li>
+          <li><a href="checklist.html">My Bookings</a></li>
+        </ul>
+      </nav>
+      <div class="auth-actions" id="auth-actions">
+        <span class="welcome-user">Welcome!</span>
+        <button class="signin-btn" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="checkout-main">
+    <div class="checkout-container">
+      <div class="checkout-header">
+        <h1>Complete Your Booking</h1>
+        <p>Secure payment processing for your vehicle rental</p>
+      </div>
+
+      <div class="checkout-content">
+        <!-- Booking Summary -->
+        <div class="booking-summary">
+          <h2>Booking Summary</h2>
+          <div class="summary-card">
+            <img id="summary-vehicle-image" src="" alt="Vehicle">
+            <div class="summary-details">
+              <h3 id="summary-vehicle-name"></h3>
+              <div class="summary-meta">
+                <span id="summary-pickup-date"></span>
+                <span id="summary-return-date"></span>
+                <span id="summary-location"></span>
+              </div>
+              <div class="summary-price">
+                <span id="summary-daily-rate"></span>
+                <span id="summary-total-days"></span>
+                <strong id="summary-total-price"></strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Payment Form -->
+        <div class="payment-section">
+          <h2>Payment Details</h2>
+          <form id="payment-form" class="payment-form">
+            <!-- Ghana Card Section -->
+            <div class="form-section">
+              <h3>Ghana Card Verification</h3>
+              <p class="section-description">Required for identity verification and booking confirmation</p>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="ghana-card-number">Ghana Card Number</label>
+                  <input type="text" id="ghana-card-number" placeholder="GHA-XXXXXXXXX-X">
+                </div>
+                <div class="form-group">
+                  <label for="full-name">Full Name (as on Ghana Card)</label>
+                  <input type="text" id="full-name" placeholder="Enter your full name">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="date-of-birth">Date of Birth</label>
+                  <input type="date" id="date-of-birth">
+                </div>
+                <div class="form-group">
+                  <label for="phone-number">Phone Number</label>
+                  <input type="tel" id="phone-number" placeholder="+233 XX XXX XXXX">
+                </div>
+              </div>
+            </div>
+
+            <!-- Payment Method -->
+            <div class="form-section">
+              <h3>Payment Method</h3>
+
+              <div class="payment-methods">
+                <label class="payment-option">
+                  <input type="radio" name="payment-method" value="card" checked>
+                  <span class="payment-label">
+                    <span class="payment-icon">💳</span>
+                    Credit/Debit Card
+                  </span>
+                </label>
+
+                <label class="payment-option">
+                  <input type="radio" name="payment-method" value="mobile-money">
+                  <span class="payment-label">
+                    <span class="payment-icon">📱</span>
+                    Mobile Money (MTN, Vodafone, AirtelTigo)
+                  </span>
+                </label>
+
+                <label class="payment-option">
+                  <input type="radio" name="payment-method" value="bank-transfer">
+                  <span class="payment-label">
+                    <span class="payment-icon">🏦</span>
+                    Bank Transfer
+                  </span>
+                </label>
+              </div>
+
+              <!-- Card Payment Fields -->
+              <div id="card-payment-fields" class="payment-fields">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="card-number">Card Number</label>
+                    <input type="text" id="card-number" placeholder="1234 5678 9012 3456">
+                  </div>
+                  <div class="form-group">
+                    <label for="card-name">Cardholder Name</label>
+                    <input type="text" id="card-name" placeholder="Peter Mensah">
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="expiry-date">Expiry Date</label>
+                    <input type="text" id="expiry-date" placeholder="MM/YY">
+                  </div>
+                  <div class="form-group">
+                    <label for="cvv">CVV</label>
+                    <input type="text" id="cvv" placeholder="123">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mobile Money Fields -->
+              <div id="mobile-money-fields" class="payment-fields hidden">
+                <div class="form-group">
+                  <label for="mobile-network">Mobile Network</label>
+                  <select id="mobile-network">
+                    <option value="">Select Network</option>
+                    <option value="mtn">MTN</option>
+                    <option value="vodafone">Vodafone</option>
+                    <option value="airteltigo">AirtelTigo</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="mobile-number">Mobile Money Number</label>
+                  <input type="tel" id="mobile-number" placeholder="+233 XX XXX XXXX or 0XXXXXXXXX">
+                  <small class="help-text">Enter the mobile number registered for mobile money (e.g., +233 24 123 4567)</small>
+                </div>
+              </div>
+
+              <!-- Bank Transfer Fields -->
+              <div id="bank-transfer-fields" class="payment-fields hidden">
+                <div class="bank-details">
+                  <h4>Bank Transfer Instructions</h4>
+                  <p>Please transfer the total amount to the following account and enter your transaction reference below:</p>
+                  <div class="bank-info">
+                    <strong>Bank:</strong> Ghana Commercial Bank (GCB)<br>
+                    <strong>Account Name:</strong> Drive Easy Rentals Ltd<br>
+                    <strong>Account Number:</strong> 1234567890123<br>
+                    <strong>Branch:</strong> Accra Central<br>
+                    <strong>Amount:</strong> <span id="bank-transfer-amount">GHS 0.00</span>
+                  </div>
+                  <div class="transfer-notice">
+                    <p><strong>⚠️ Important:</strong> After making the transfer, enter the transaction reference/ID from your bank SMS or receipt below.</p>
+                  </div>
+                  <div class="form-group">
+                    <label for="transaction-id">Transaction Reference/ID</label>
+                    <input type="text" id="transaction-id" placeholder="Enter transaction reference (e.g., ABC123456789)" required>
+                    <small class="help-text">This is usually found in your bank SMS or transaction receipt</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Terms and Conditions -->
+            <div class="form-section">
+              <div class="terms-section">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="terms-agreement">
+                  <span>I agree to the <a href="terms.html" target="_blank">Terms and Conditions</a> and <a href="rental-agreement.html" target="_blank">Rental Agreement</a></span>
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" id="insurance-agreement">
+                  <span>I acknowledge the insurance coverage and liability terms</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="form-actions">
+              <button type="button" class="btn-secondary" onclick="window.location.href='vehicle.html'">Back to Vehicles</button>
+              <button type="submit" class="btn-primary">Complete Payment</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+  <script src="javascript/checkout.js"></script>
+</body>
+</html>

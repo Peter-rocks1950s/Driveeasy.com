@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Peter Mensah">
+  <meta name="description" content="Vehicle Rental Agreement for Drive Easy rentals.">
+  <title>Rental Agreement | Drive Easy</title>
+  <link rel="icon" type="image/png" href="images/logo/justcarlogo.png">
+  <link rel="stylesheet" href="css/terms.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/logo/logowithoutbg.png" alt="Drive Easy logo">
+        </a>
+      </div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="vehicle.html">Vehicles</a></li>
+          <li><a href="checklist.html">My Bookings</a></li>
+        </ul>
+      </nav>
+      <div class="auth-actions" id="auth-actions">
+        <span class="welcome-user">Welcome!</span>
+        <button class="signin-btn" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="terms-main">
+    <div class="terms-container">
+      <div class="terms-header">
+        <h1>Vehicle Rental Agreement</h1>
+        <p class="last-updated">Last updated: April 21, 2026</p>
+      </div>
+
+      <div class="terms-content">
+        <div class="agreement-header">
+          <h2>DRIVE EASY VEHICLE RENTAL AGREEMENT</h2>
+          <p>This Vehicle Rental Agreement ("Agreement") is entered into between Drive Easy Rentals Ltd. ("Company") and the undersigned renter ("Renter") on the date of booking.</p>
+        </div>
+
+        <section class="terms-section">
+          <h2>1. Vehicle Information</h2>
+          <div class="vehicle-info-placeholder">
+            <p><strong>Vehicle Make/Model:</strong> [To be filled at checkout]</p>
+            <p><strong>Vehicle Identification Number (VIN):</strong> [To be provided at pickup]</p>
+            <p><strong>License Plate Number:</strong> [To be provided at pickup]</p>
+            <p><strong>Rental Period:</strong> [Pickup Date] to [Return Date]</p>
+          </div>
+        </section>
+
+        <section class="terms-section">
+          <h2>2. Renter Information</h2>
+          <div class="renter-info-placeholder">
+            <p><strong>Full Name:</strong> [Renter's Full Name]</p>
+            <p><strong>Ghana Card Number:</strong> [Ghana Card Number]</p>
+            <p><strong>Driver's License Number:</strong> [License Number]</p>
+            <p><strong>Contact Information:</strong> [Phone & Email]</p>
+            <p><strong>Address:</strong> [Billing Address]</p>
+          </div>
+        </section>
+
+        <section class="terms-section">
+          <h2>3. Rental Terms and Conditions</h2>
+          <h3>3.1 Vehicle Usage</h3>
+          <p>The Renter agrees to use the vehicle solely for lawful purposes and in accordance with all applicable traffic laws and regulations in Ghana. The vehicle shall not be used for:</p>
+          <ul>
+            <li>Car racing or speed testing</li>
+            <li>Off-road driving except on designated roads</li>
+            <li>Carrying illegal substances or contraband</li>
+            <li>Subleasing or renting to third parties</li>
+            <li>Transporting more passengers than legally permitted</li>
+          </ul>
+
+          <h3>3.2 Authorized Drivers</h3>
+          <p>Only the Renter and additional authorized drivers listed below are permitted to operate the vehicle:</p>
+          <div class="authorized-drivers">
+            <p>1. [Primary Driver Name] - License: [License Number]</p>
+            <p>2. [Additional Driver Name] - License: [License Number]</p>
+          </div>
+
+          <h3>3.3 Vehicle Condition</h3>
+          <p>The Renter acknowledges receipt of the vehicle in good working condition and agrees to return it in the same condition, subject to normal wear and tear. The Renter is responsible for any damage, loss, or theft occurring during the rental period.</p>
+        </section>
+
+        <section class="terms-section">
+          <h2>4. Payment Terms</h2>
+          <h3>4.1 Rental Rates</h3>
+          <p>The Renter agrees to pay the following charges:</p>
+          <ul>
+            <li>Base Rental Rate: [Daily Rate] × [Number of Days] = [Total Base]</li>
+            <li>Insurance Coverage: [Insurance Amount]</li>
+            <li>Additional Fees: [Any applicable surcharges]</li>
+            <li><strong>Total Amount Due: [Total Amount]</strong></li>
+          </ul>
+
+          <h3>4.2 Payment Method</h3>
+          <p>Payment shall be made via [Payment Method] in accordance with the terms selected during booking.</p>
+
+          <h3>4.3 Late Returns</h3>
+          <p>Late returns will incur additional charges at the daily rate plus a late fee. The Company reserves the right to charge the Renter's payment method for any additional fees incurred.</p>
+        </section>
+
+        <section class="terms-section">
+          <h2>5. Insurance and Liability</h2>
+          <h3>5.1 Insurance Coverage</h3>
+          <p>The rental includes basic insurance coverage as follows:</p>
+          <ul>
+            <li>Third-party liability coverage up to [Amount]</li>
+            <li>Collision damage waiver (CDW)</li>
+            <li>Theft protection</li>
+            <li>Personal accident insurance for driver</li>
+          </ul>
+
+          <h3>5.2 Renter's Responsibility</h3>
+          <p>The Renter remains responsible for:</p>
+          <ul>
+            <li>Deductibles and excess amounts</li>
+            <li>Damage caused by negligence or misuse</li>
+            <li>Loss of personal belongings</li>
+            <li>Fines and penalties incurred during rental</li>
+            <li>Fuel costs and refueling charges</li>
+          </ul>
+        </section>
+
+        <section class="terms-section">
+          <h2>6. Termination and Return</h2>
+          <p>The Company may terminate this agreement immediately if:</p>
+          <ul>
+            <li>The Renter breaches any term of this agreement</li>
+            <li>The vehicle is used in violation of applicable laws</li>
+            <li>The Renter fails to make required payments</li>
+            <li>The vehicle is involved in an accident requiring repair</li>
+          </ul>
+          <p>The vehicle must be returned to the designated location in clean condition with a full tank of fuel.</p>
+        </section>
+
+        <section class="terms-section">
+          <h2>7. Indemnification</h2>
+          <p>The Renter agrees to indemnify and hold harmless Drive Easy Rentals Ltd., its officers, directors, employees, and agents from any and all claims, damages, losses, costs, and expenses arising from the Renter's use of the vehicle.</p>
+        </section>
+
+        <section class="terms-section">
+          <h2>8. Governing Law</h2>
+          <p>This Agreement shall be governed by and construed in accordance with the laws of the Republic of Ghana. Any disputes arising from this Agreement shall be subject to the exclusive jurisdiction of the Ghanaian courts.</p>
+        </section>
+
+        <section class="terms-section">
+          <h2>9. Signatures</h2>
+          <div class="signature-section">
+            <div class="signature-block">
+              <p><strong>Renter's Signature:</strong> ___________________________</p>
+              <p><strong>Date:</strong> ___________________________</p>
+              <p><strong>Print Name:</strong> ___________________________</p>
+            </div>
+
+            <div class="signature-block">
+              <p><strong>Drive Easy Representative:</strong> ___________________________</p>
+              <p><strong>Date:</strong> ___________________________</p>
+              <p><strong>Print Name:</strong> ___________________________</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="terms-section">
+          <h2>10. Contact Information</h2>
+          <p>For questions about this Rental Agreement, please contact:</p>
+          <div class="contact-info">
+            <p><strong>Drive Easy Rentals Ltd.</strong></p>
+            <p><strong>Address:</strong> GD-071-5767 Breadbox St, Accra, Ghana</p>
+            <p><strong>Phone:</strong> +233 (054) 302-1377</p>
+            <p><strong>Email:</strong> <a href="mailto:driveeasy1950s@gmail.com">info@driveeasy.com</a></p>
+            <p><strong>Website:</strong> www.driveeasy.com</p>
+          </div>
+        </section>
+      </div>
+
+      <div class="terms-footer">
+        <a href="terms.html" class="btn-secondary">View Terms & Conditions</a>
+        <a href="checkout.html" class="btn-primary">Back to Checkout</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="javascript/terms.js"></script>
+</body>
+</html>

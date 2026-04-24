@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author"   content="Peter Mensah">
+<meta name="description" content="A simple car rental system built with HTML, CSS, and JavaScript. Browse available vehicles, book your ride, and enjoy a seamless rental experience.">
+<title>Drive Easy</title>
+<!--Linking external css-->
+<link rel="icon" type="image/png" href="images/logo/justcarlogo.png">
+<link rel="stylesheet" type="text/css" href="css/index.css">
+<link rel="stylesheet" type="text/css" href="fonts/css/all.css">
+
+</head>
+<body><!--Background movable video-->
+  <video autoplay muted loop>
+    <source src="images/videos/bg.mp4.webm" type="video/mp4">
+  </video>
+  <!-- Header of the page containing all nav links-->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <img src="images/logo/logowithoutbg.png">
+      </div>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#" onclick="location.href='vehicle.html'">Vehicles</a></li>
+          <li><a href="#" onclick="location.href='checklist.html'">My Bookings</a></li>
+        </ul>
+      </nav>
+      <div class="auth-actions" id="auth-actions">
+        <button class="signin-btn" onclick="location.href='createaccount.html'">Create Account</button>
+        <button class="signin-btn" onclick="location.href='login.html'">Sign In</button>
+      </div>
+    </div>
+  </header><!--nav bar ends-->
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Find Your Perfect Ride</h1>
+      <p>
+        Premium vehicle rentals at your fingertips. Browse our fleet and book instantly.
+      </p>
+      <a href="#" class="hero-btn" onclick="location.href='vehicle.html'">Browse Vehicles</a>
+    </div>
+  </section>
+
+  <section class="features"><!--features section starts-->
+    <div class="feature-card">
+      <div class="feature-icon">🔍</div>
+      <h3>Easy Browsing</h3>
+      <p>
+        Find your ideal vehicle from our extensive fleet with advanced filters.
+      </p>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-icon">🗓</div>
+      <h3>Instant Booking</h3>
+      <p>
+        Reserve your vehicle in minutes with our streamlined booking process.
+      </p>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-icon">🛡</div>
+      <h3>Secure Payment</h3>
+      <p>
+        Safe and secure payment processing with industry-leading encryption.
+      </p>
+    </div>
+  </section><!--features section ends-->
+
+  <section class="service-support" id="services"><!--services & support section starts-->
+    <div class="service-support-header">
+      <h2>Services & Support</h2>
+      <p>At Drive Easy, every rental comes with premium service and responsive support. Whether you need help before booking, during your trip, or after returning the vehicle, we’ve got your back.</p>
+    </div>
+    <div class="service-grid">
+      <article class="service-card">
+        <h3>Complete Rental Services</h3>
+        <ul>
+          <li>Every vehicle is inspected, cleaned, and ready to drive.</li>
+          <li>Flexible booking options for daily, weekly, and long-term rentals.</li>
+          <li>Clear pricing with no hidden fees and easy checkout.</li>
+          <li>Delivery and pickup services available in select areas.</li>
+        </ul>
+      </article>
+      <article class="service-card">
+        <h3>Trusted Support</h3>
+        <ul>
+          <li>24/7 customer support for booking changes, questions, and emergencies.</li>
+          <li>Roadside assistance for flat tires, lockouts, battery boosts, and towing.</li>
+          <li>Maintenance coverage during your rental.</li>
+          <li>Fast help with payments, invoices, and reservation updates.</li>
+        </ul>
+      </article>
+    </div>
+  </section><!--services & support section ends-->
+
+  <!-- Here shows fleet of cars on rentals -->
+  <section class="featured">
+  <div class="featured-header">
+    <div>
+      <h2>Featured Vehicles</h2>
+      <p>Discover our most popular rentals</p>
+    </div>
+
+    <a href="#" class="view-all" onclick="location.href='vehicle.html'">View All</a>
+  </div>
+
+  <div class="featured-grid">
+    <article class="vehicle-card">
+      <img src="images/cars/Toyota Land Cruiser.jpg" alt="Toyota Land Cruiser">
+      <h3>Toyota Land Cruiser</h3>
+      <p>Spacious luxury SUV with top-tier safety and comfort.</p>
+      <span class="price">$149/day</span>
+    </article>
+
+    <article class="vehicle-card">
+      <img src="images/cars/2021 Mercedes-AMG GLE53 Coupe electrifies.jpg" alt="Mercedes-AMG GLE53">
+      <h3>Mercedes-AMG GLE53</h3>
+      <p>High-performance coupe for style and power.</p>
+      <span class="price">$189/day</span>
+    </article>
+
+    <article class="vehicle-card">
+      <img src="images/cars/2022 Hyundai Tucson PHEV Revealed, Offers 32-Mile Electric Range.jpg" alt="Hyundai Tucson PHEV">
+      <h3>Hyundai Tucson PHEV</h3>
+      <p>Eco-friendly hybrid with excellent range and tech.</p>
+      <span class="price">$129/day</span>
+    </article>
+
+    <article class="vehicle-card">
+      <img src="images/cars/2018 Mazda6 Signature Overview_ Affordable Luxury.jpg" alt="Mazda6 Signature">
+      <h3>Mazda6 Signature</h3>
+      <p>Premium sedan with refined handling and comfort.</p>
+      <span class="price">$99/day</span>
+    </article>
+
+    <article class="vehicle-card">
+      <img src="images/cars/hyundai tucson.jpg" alt="Hyundai Tucson">
+      <h3>Hyundai Tucson</h3>
+      <p>Reliable compact SUV perfect for city and road trips.</p>
+      <span class="price">$119/day</span>
+    </article>
+
+    <article class="vehicle-card">
+      <img src="images/cars/wallpaper.jpg" alt="Premium Ride">
+      <h3>Premium Ride</h3>
+      <p>Smooth ride with a premium finish for all occasions.</p>
+      <span class="price">$139/day</span>
+    </article>
+
+    <article class="vehicle-card">
+      <img src="images/cars/Ford F350 Super Duty with Custom grille and black lights.jpg" alt="Ford F350 Super Duty">
+      <h3>Ford F350 Super Duty</h3>
+      <p>Heavy-duty truck built for tough hauls and durability.</p>
+      <span class="price">$159/day</span>
+    </article>
+
+    <article class="vehicle-card">
+      <img src="images/cars/The 2019 Macan Keeps Porsche Tradition Alive.jpg" alt="Porsche Macan">
+      <h3>Porsche Macan</h3>
+      <p>Sporty compact SUV that combines performance and comfort.</p>
+      <span class="price">$169/day</span>
+    </article>
+
+    <article class="vehicle-card">
+      <img src="images/cars/download (3).jpg" alt="City Sedan">
+      <h3>City Sedan</h3>
+      <p>Efficient and compact for easy parking and urban use.</p>
+      <span class="price">$79/day</span>
+    </article>
+
+    <article class="vehicle-card">
+      <img src="images/cars/download (4).jpg" alt="Classic Muscle">
+      <h3>Classic Muscle</h3>
+      <p>Retro style with bold performance and strong presence.</p>
+      <span class="price">$149/day</span>
+    </article>
+
+    <article class="vehicle-card">
+      <img src="images/cars/download (5).jpg" alt="Convertible Cruiser">
+      <h3>Convertible Cruiser</h3>
+      <p>Open-top freedom for scenic drives and leisure rides.</p>
+      <span class="price">$139/day</span>
+    </article>
+
+    <article class="vehicle-card">
+      <img src="images/cars/download (6).jpg" alt="Rugged Offroad">
+      <h3>Rugged Offroad</h3>
+      <p>High ground clearance and offroad capability for adventure.</p>
+      <span class="price">$159/day</span>
+    </article>
+  </div>
+  </section><!--FLEET OF CARS END-->
+
+  <!--FOOTER BEGINS-->
+  <div class="footer_1">
+    <footer>
+      <div class="footer-about">
+        <h3>Drive Easy</h3>
+        <p>Your trusted partner for seamless car rentals. Browse, book, and hit the road in minutes with confidence.</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/peter.rocks1950s?igsh=MXQyaG5tbjE5d2toNg%3D%3D&utm_source=qr" target="_blank"><i class="fa-brands fa-instagram" id="instagram"></i></a>
+          <a href="https://www.whatsapp.com" target="_blank"><i class="fa-brands fa-whatsapp" id="whatsapp"></i></a>
+          <a href="https://www.twitter.com" target="_blank"><i class="fa-brands fa-twitter" id="twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="vehicle.html">Vehicles</a></li>
+          <li><a href="vehicle.html">Book Now</a></li>
+          <li><a href="#services">Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Contact</h3>
+        <p><strong>Phone:</strong> +233 (054) 302‑1377</p>
+        <p><strong>Email:</strong> <a href="mailto:driveeasy1950s@gmail.com">info@driveeasy.com</a></p>
+        <p><strong>Address:</strong> GD-071-5767 Breadbox St, Accra, Ghana</p>
+      </div>
+
+      <div class="footer-cta">
+        <h3>Stay in the loop</h3>
+        <p>Join our newsletter for the latest deals and updates.</p>
+
+        <!-- I USED FORMSPREE FOR EMAIL SUBSCRIPTION -->
+        <form action="https://formspree.io/f/xgorvkyz" method="POST">
+          <input type="email" name="email" placeholder="Enter your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Drive Easy. All Rights Reserved.</span>
+        <span>Designed by Group 5</span>
+      </div>
+    </footer>
+  </div>
+  <!--FOOTER ENDS-->
+
+ <script src="javascript/index.js"></script>
+</body>
+</html>

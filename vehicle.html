@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Peter Mensah">
+  <meta name="description" content="Explore premium vehicles, compare features, and book your ideal ride with Drive Easy.">
+  <title>Vehicle Marketplace | Drive Easy</title>
+  <link rel="stylesheet" href="css/vehicle.css">
+  <link rel="stylesheet" type="text/css" href="fonts/css/all.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <img src="images/logo/logowithoutbg.png" alt="Drive Easy logo">
+      </div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="vehicle.html" class="active">Vehicles</a></li>
+          <li><a href="checklist.html">My Bookings</a></li>
+        </ul>
+      </nav>
+      <div class="auth-actions" id="auth-actions">
+        <button class="signin-btn" onclick="location.href='createaccount.html'">Create Account</button>
+        <button class="signin-btn" onclick="location.href='login.html'">Sign In</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="vehicle-hero">
+      <div class="hero-panel">
+        <div class="hero-copy">
+          <span class="eyebrow">Market Intelligence</span>
+          <h1>Discover the best vehicle options with clear pricing and trusted ratings.</h1>
+          <p>Access inspected, curated rental vehicles with detailed specifications, transparent rates, and premium service assurance.</p>
+          <div class="hero-actions">
+            <a href="#inventory">Browse inventory</a>
+            <a href="Booking.html">Reserve a ride</a>
+          </div>
+          <div class="search-panel">
+            <div class="search-grid">
+              <div class="search-field">
+                <label for="query">Search make or model</label>
+                <input id="query" type="text" placeholder="e.g. Honda Civic, Porsche Macan">
+              </div>
+              <div class="search-field">
+                <label for="category">Category</label>
+                <select id="category">
+                  <option>All categories</option>
+                  <option>Sedan</option>
+                  <option>SUV</option>
+                  <option>Truck</option>
+                  <option>Luxury</option>
+                  <option>Sports</option>
+                </select>
+              </div>
+              <div class="search-field">
+                <label for="min-price">Min rate</label>
+                <input id="min-price" type="number" placeholder="$50">
+              </div>
+              <div class="search-field">
+                <label for="max-price">Max rate</label>
+                <input id="max-price" type="number" placeholder="$350">
+              </div>
+            </div>
+            <div class="search-actions">
+              <button type="button">Find vehicles</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-card">
+            <strong>10+</strong>
+            <span>Cars in stock</span>
+          </div>
+          <div class="stat-card">
+            <strong>4.9/5</strong>
+            <span>Average customer rating</span>
+          </div>
+          <div class="stat-card">
+            <strong>24/7</strong>
+            <span>Support coverage</span>
+          </div>
+          <div class="stat-card">
+            <strong>100%</strong>
+            <span>Verified availability</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inventory" id="inventory">
+      <div class="inventory-header">
+        <div>
+          <h2>Featured Vehicle Inventory</h2>
+          <p>Hand-selected rental vehicles for every type of journey — from city commuters to premium luxury and adventure-ready SUVs.</p>
+        </div>
+        <div class="sort-bar">
+          <label for="sort">Sort by</label>
+          <select id="sort">
+            <option>Best match</option>
+            <option>Price: low to high</option>
+            <option>Price: high to low</option>
+            <option>Top rated</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="vehicle-grid">
+        <article class="vehicle-card">
+          <img src="images/cars/Covorase Toyota Corolla E210 Sedan Compatibile 2022-2024 _ Red.jpg" alt="Toyota Corolla">
+          <div class="vehicle-card-content">
+            <div class="vehicle-card-header">
+              <div class="vehicle-name">Toyota Corolla</div>
+              <span class="vehicle-level">Sedan</span>
+            </div>
+            <div class="vehicle-meta">
+              <span class="meta-pill">4 seats</span>
+              <span class="meta-pill">Hybrid</span>
+              <span class="meta-pill">Automatic</span>
+            </div>
+            <div class="vehicle-details">Comfortable city driving with efficient fuel economy and responsive handling.</div>
+            <div class="vehicle-footer">
+              <div class="vehicle-price">$50 / day</div>
+              <button class="vehicle-cta" onclick="openVehicleModal('Toyota Corolla', 'Sedan', '5 seats, Hybrid, Automatic', 'Comfortable city driving with efficient fuel economy and responsive handling.', '$50', 'images/cars/Covorase Toyota Corolla E210 Sedan Compatibile 2022-2024 _ Red.jpg')">View</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vehicle-card">
+          <img src="images/cars/2026 Honda Civic Si Review, Pricing, and Specs.jpg" alt="Honda Civic">
+          <div class="vehicle-card-content">
+            <div class="vehicle-card-header">
+              <div class="vehicle-name">Honda Civic</div>
+              <span class="vehicle-level">Sedan</span>
+            </div>
+            <div class="vehicle-meta">
+              <span class="meta-pill">5 seats</span>
+              <span class="meta-pill">Petrol</span>
+              <span class="meta-pill">Manual</span>
+            </div>
+            <div class="vehicle-details">Sporty, precise, and ideal for daily driving with a premium-feel interior.</div>
+            <div class="vehicle-footer">
+              <div class="vehicle-price">$60 / day</div>
+              <button class="vehicle-cta" onclick="openVehicleModal('Honda Civic', 'Sedan', '5 seats, Petrol, Manual', 'Sporty, precise, and ideal for daily driving with a premium-feel interior.', '$60', 'images/cars/2026 Honda Civic Si Review, Pricing, and Specs.jpg')">View</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vehicle-card">
+          <img src="images/cars/Hyundai Elantra - Consumer Reports.jpg" alt="Hyundai Elantra">
+          <div class="vehicle-card-content">
+            <div class="vehicle-card-header">
+              <div class="vehicle-name">Hyundai Elantra</div>
+              <span class="vehicle-level">Sedan</span>
+            </div>
+            <div class="vehicle-meta">
+              <span class="meta-pill">5 seats</span>
+              <span class="meta-pill">Petrol</span>
+              <span class="meta-pill">Automatic</span>
+            </div>
+            <div class="vehicle-details">Balanced comfort and efficiency with modern safety features for easy travel.</div>
+            <div class="vehicle-footer">
+              <div class="vehicle-price">$55 / day</div>
+              <button class="vehicle-cta" onclick="openVehicleModal('Hyundai Elantra', 'Sedan', '5 seats, Petrol, Automatic', 'Balanced comfort and efficiency with modern safety features for easy travel.', '$55', 'images/cars/Hyundai Elantra - Consumer Reports.jpg')">View</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vehicle-card">
+          <img src="images/cars/Toyota Land Cruiser.jpg" alt="Toyota Land Cruiser">
+          <div class="vehicle-card-content">
+            <div class="vehicle-card-header">
+              <div class="vehicle-name">Toyota Land Cruiser</div>
+              <span class="vehicle-level">SUV</span>
+            </div>
+            <div class="vehicle-meta">
+              <span class="meta-pill">7 seats</span>
+              <span class="meta-pill">Diesel</span>
+              <span class="meta-pill">Automatic</span>
+            </div>
+            <div class="vehicle-details">Premium off-road capability with spacious luxury for family and weekend adventures.</div>
+            <div class="vehicle-footer">
+              <div class="vehicle-price">$149 / day</div>
+              <button class="vehicle-cta" onclick="openVehicleModal('Toyota Land Cruiser', 'SUV', '7 seats, Diesel, Automatic', 'Premium off-road capability with spacious luxury for family and weekend adventures.', '$149', 'images/cars/Toyota Land Cruiser.jpg')">View</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vehicle-card">
+          <img src="images/cars/2021 Mercedes-AMG GLE53 Coupe electrifies.jpg" alt="Mercedes-AMG GLE53">
+          <div class="vehicle-card-content">
+            <div class="vehicle-card-header">
+              <div class="vehicle-name">Mercedes-AMG GLE53</div>
+              <span class="vehicle-level">Luxury</span>
+            </div>
+            <div class="vehicle-meta">
+              <span class="meta-pill">5 seats</span>
+              <span class="meta-pill">Hybrid</span>
+              <span class="meta-pill">Automatic</span>
+            </div>
+            <div class="vehicle-details">High-performance luxury with premium comfort, technology, and refinement.</div>
+            <div class="vehicle-footer">
+              <div class="vehicle-price">$189 / day</div>
+              <button class="vehicle-cta" onclick="openVehicleModal('Mercedes-AMG GLE53', 'Luxury', '5 seats, Hybrid, Automatic', 'High-performance luxury with premium comfort, technology, and refinement.', '$189', 'images/cars/2021 Mercedes-AMG GLE53 Coupe electrifies.jpg')">View</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vehicle-card">
+          <img src="images/cars/2022 Hyundai Tucson PHEV Revealed, Offers 32-Mile Electric Range.jpg" alt="Hyundai Tucson PHEV">
+          <div class="vehicle-card-content">
+            <div class="vehicle-card-header">
+              <div class="vehicle-name">Hyundai Tucson PHEV</div>
+              <span class="vehicle-level">SUV</span>
+            </div>
+            <div class="vehicle-meta">
+              <span class="meta-pill">5 seats</span>
+              <span class="meta-pill">Hybrid</span>
+              <span class="meta-pill">Automatic</span>
+            </div>
+            <div class="vehicle-details">Modern plug-in hybrid SUV engineered for efficiency and city-to-highway versatility.</div>
+            <div class="vehicle-footer">
+              <div class="vehicle-price">$129 / day</div>
+              <button class="vehicle-cta" onclick="openVehicleModal('Hyundai Tucson PHEV', 'SUV', '5 seats, Hybrid, Automatic', 'Modern plug-in hybrid SUV engineered for efficiency and city-to-highway versatility.', '$129', 'images/cars/2022 Hyundai Tucson PHEV Revealed, Offers 32-Mile Electric Range.jpg')">View</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vehicle-card">
+          <img src="images/cars/2018 Mazda6 Signature Overview_ Affordable Luxury.jpg" alt="Mazda6 Signature">
+          <div class="vehicle-card-content">
+            <div class="vehicle-card-header">
+              <div class="vehicle-name">Mazda6 Signature</div>
+              <span class="vehicle-level">Sedan</span>
+            </div>
+            <div class="vehicle-meta">
+              <span class="meta-pill">5 seats</span>
+              <span class="meta-pill">Petrol</span>
+              <span class="meta-pill">Automatic</span>
+            </div>
+            <div class="vehicle-details">Premium executive sedan with a luxurious interior and smooth highway performance.</div>
+            <div class="vehicle-footer">
+              <div class="vehicle-price">$99 / day</div>
+              <button class="vehicle-cta" onclick="openVehicleModal('Mazda6 Signature', 'Sedan', '5 seats, Petrol, Automatic', 'Premium executive sedan with a luxurious interior and smooth highway performance.', '$99', 'images/cars/2018 Mazda6 Signature Overview_ Affordable Luxury.jpg')">View</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vehicle-card">
+          <img src="images/cars/hyundai tucson.jpg" alt="Hyundai Tucson">
+          <div class="vehicle-card-content">
+            <div class="vehicle-card-header">
+              <div class="vehicle-name">Hyundai Tucson</div>
+              <span class="vehicle-level">SUV</span>
+            </div>
+            <div class="vehicle-meta">
+              <span class="meta-pill">5 seats</span>
+              <span class="meta-pill">Petrol</span>
+              <span class="meta-pill">Automatic</span>
+            </div>
+            <div class="vehicle-details">Reliable mid-size SUV with modern amenities, comfort, and flexible cargo space.</div>
+            <div class="vehicle-footer">
+              <div class="vehicle-price">$119 / day</div>
+              <button class="vehicle-cta" onclick="openVehicleModal('Hyundai Tucson', 'SUV', '5 seats, Petrol, Automatic', 'Reliable mid-size SUV with modern amenities, comfort, and flexible cargo space.', '$119', 'images/cars/hyundai tucson.jpg')">View</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer-clean">
+      <div class="footer-brand">
+        <h3>Drive Easy</h3>
+        <p>Your trusted car rental marketplace for premium vehicles, verified service, and fast booking.</p>
+     <!--Social links-->
+       <div class="social-links">
+          <a href="https://www.instagram.com/peter.rocks1950s?igsh=MXQyaG5tbjE5d2toNg%3D%3D&utm_source=qr" target="_blank"><i class="fa-brands fa-instagram" id="instagram"></i></a>
+          <a href="https://www.whatsapp.com" target="_blank"><i class="fa-brands fa-whatsapp" id="whatsapp"></i></a>
+          <a href="https://www.twitter.com" target="_blank"><i class="fa-brands fa-twitter" id="twitter"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="vehicle.html">Vehicles</a>
+        <a href="Booking.html">Booking</a>
+        <a href="#">Support</a>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p><strong>Phone:</strong> +233 (054) 302-1377</p>
+        <p><strong>Email:</strong><a href="mailto:driveeasy1950s@gmail.com" style="text-decoration: none;">info@driveeasy.com</a></p>
+        <p><strong>Address:</strong> GD-071-5767 Breadbox St, Accra, Ghana</p>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Stay updated</h4>
+        <p>Subscribe for new vehicle arrivals, special rates, and rental tips.</p>
+        <form action="#" method="get">
+          <input type="email" name="email" placeholder="Enter your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Drive Easy</span>
+        <span>Designed by Group 5</span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Login Prompt Modal -->
+  <div id="login-prompt-modal" class="modal">
+    <div class="modal-content login-prompt-content">
+      <span class="close-modal" onclick="closeLoginPromptModal()">&times;</span>
+      <div class="login-prompt-body">
+        <h3>Sign In Required</h3>
+        <p>To complete your booking, please sign in to your account or create a new one.</p>
+        <div class="login-prompt-actions">
+          <button class="signin-btn" onclick="redirectToLogin()">Sign In</button>
+          <button class="signin-btn" onclick="redirectToCreateAccount()">Create Account</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vehicle Details Modal -->
+  <div id="vehicle-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal" onclick="closeVehicleModal()">&times;</span>
+      <div class="modal-header">
+        <img id="modal-vehicle-image" src="" alt="Vehicle Image">
+        <div class="modal-vehicle-info">
+          <h2 id="modal-vehicle-name"></h2>
+          <span id="modal-vehicle-category" class="vehicle-level"></span>
+          <div id="modal-vehicle-meta" class="vehicle-meta"></div>
+          <p id="modal-vehicle-description"></p>
+          <div class="modal-price">
+            <strong id="modal-vehicle-price"></strong> / day
+          </div>
+        </div>
+      </div>
+      <div class="modal-body">
+        <h3>Book This Vehicle</h3>
+        <form id="booking-form" class="booking-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pickup-date">Pickup Date</label>
+              <input type="date" id="pickup-date" required>
+            </div>
+            <div class="form-group">
+              <label for="return-date">Return Date</label>
+              <input type="date" id="return-date" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pickup-location">Pickup Location</label>
+              <select id="pickup-location" required>
+                <option value="">Select location</option>
+                <option value="accra">Accra, Ghana</option>
+                <option value="kumasi">Kumasi, Ghana</option>
+                <option value="tema">Tema, Ghana</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="return-location">Return Location</label>
+              <select id="return-location" required>
+                <option value="">Select location</option>
+                <option value="accra">Accra, Ghana</option>
+                <option value="kumasi">Kumasi, Ghana</option>
+                <option value="tema">Tema, Ghana</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="additional-notes">Additional Notes (Optional)</label>
+            <textarea id="additional-notes" rows="3" placeholder="Any special requests or notes..."></textarea>
+          </div>
+          <button type="submit" class="book-now-btn">Book Now</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="javascript/vehicle.js"></script>
+</body>
+</html>

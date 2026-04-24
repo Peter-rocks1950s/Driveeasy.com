@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Peter Mensah">
+  <meta name="description" content="View your booking checklist and rental history with Drive Easy.">
+  <title>My Bookings | Drive Easy</title>
+  <link rel="icon" type="image/png" href="images/logo/justcarlogo.png">
+  <link rel="stylesheet" href="css/checklist.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">      
+        <div class="logo">
+          <img src="images/logo/logowithoutbg.png">
+        </div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="vehicle.html">Vehicles</a></li>
+          <li><a href="checklist.html" class="active">My Bookings</a></li>
+        </ul>
+      </nav>
+      <div class="auth-actions" id="auth-actions">
+        <span class="welcome-user">Welcome!</span>
+        <button class="signin-btn" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <!---My Bookings start-->
+  <main class="checklist-main">
+    <div class="checklist-container">
+      <div class="checklist-header">
+        <h1>My Bookings</h1>
+        <p>View your booking history and manage your rentals</p>
+      </div>
+
+      <!-- Pending Bookings Section -->
+      <div class="bookings-section">
+        <h2>Pending Bookings</h2>
+        <div id="pending-bookings" class="bookings-grid">
+          <!-- Pending bookings will be populated here -->
+          <div class="no-bookings">
+            <div class="no-bookings-icon">📋</div>
+            <h3>No Pending Bookings</h3>
+            <p>You don't have any pending bookings. Start by browsing our vehicle collection!</p>
+            <a href="vehicle.html" class="btn-primary">Browse Vehicles</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Confirmed Bookings Section -->
+      <div class="bookings-section">
+        <h2>Confirmed Bookings</h2>
+        <div id="confirmed-bookings" class="bookings-grid">
+          <!-- Confirmed bookings will be populated here -->
+          <div class="no-bookings">
+            <div class="no-bookings-icon">✅</div>
+            <h3>No Confirmed Bookings</h3>
+            <p>Your confirmed bookings will appear here once payment is processed.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Booking History Section -->
+      <div class="bookings-section">
+        <h2>Booking History</h2>
+        <div id="booking-history" class="bookings-grid">
+          <!-- Booking history will be populated here -->
+          <div class="no-bookings">
+            <div class="no-bookings-icon">📚</div>
+            <h3>No Booking History</h3>
+            <p>Your past bookings will be stored here for your reference.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main><!-- My Bookings end -->
+
+  <script src="javascript/checklist.js"></script>
+</body>
+</html>
